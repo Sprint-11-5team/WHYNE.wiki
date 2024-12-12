@@ -1,1 +1,1 @@
-Welcome to the WHYNE wiki!
+test
