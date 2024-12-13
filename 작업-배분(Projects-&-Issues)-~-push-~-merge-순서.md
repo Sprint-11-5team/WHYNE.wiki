@@ -5,20 +5,20 @@
 ![image](https://github.com/user-attachments/assets/9ac1bbf2-7b63-4b05-990b-dd2048a5aa27)
         
 2. Create a branch → Branch name 생성
-    - `feature/이슈번호-이슈이름`
+    - `features/이슈번호-이슈이름`
     - 참고 사진
 ![image](https://github.com/user-attachments/assets/1040e163-f274-4e14-843b-21e8b215b650)
 ![image](https://github.com/user-attachments/assets/a19411e1-70a6-4622-8599-686aa9ff77a7)
 
         
-3. `git fetch origin` → `git checkout feature/이슈번호-이슈이름`
+3. `git fetch origin` → `git checkout features/이슈번호-이슈이름`
 ![image](https://github.com/user-attachments/assets/5957a2ec-89a6-48af-960e-3bd6c83b289e)
 
     
-4. `git add .`  → `git commit -m “Feat: 신기능 추가”` → `git push` / `git push origin feature/이슈번호-이슈이름`
+4. `git add .`  → `git commit -m “Feat: 신기능 추가”` → `git push` / `git push origin features/이슈번호-이슈이름`
     - git push 라고만 쳐도 되는 건, branch 가 그대로였을 때 기준임!
         - 헷갈린다 다른 branch 아닌가 싶다면 `git branch`
-            - 현재 branch 가 `feature/이슈번호-이슈이름` 이어야 함
+            - 현재 branch 가 `features/이슈번호-이슈이름` 이어야 함
 5. 아래 사진처럼 `base: develop` 로 PR
 ![image](https://github.com/user-attachments/assets/f93a5af0-8e61-4300-82fb-bc44fbe94e70)
     
