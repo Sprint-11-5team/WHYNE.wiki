@@ -19,7 +19,6 @@
     - git push 라고만 쳐도 되는 건, branch 가 그대로였을 때 기준임!
         - 헷갈린다 다른 branch 아닌가 싶다면 `git branch`
             - 현재 branch 가 `feature/이슈번호-이슈이름` 이어야 함
-    - feature 다음 / 표시는 폴더구조 의미 x. 그냥 구분자임.
 5. 아래 사진처럼 `base: develop` 로 PR
 ![image](https://github.com/user-attachments/assets/f93a5af0-8e61-4300-82fb-bc44fbe94e70)
     
