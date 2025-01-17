@@ -24,7 +24,7 @@
     │   ├── components/       # 재사용 가능한 컴포넌트(css 관련 파일도 이 폴더에)
     │   │   ├── layout/       # Header, footer, etc.
     │   │   ├── common/       # Button, DropDown, etc.
-    │   ├── pages/            # Next.js 페이지 라우트
+    │   ├── app/              # Next.js app 라우트
     │   │   ├── api/          # API 라우트
     │   │   ├── auth/         # 인증 관련 페이지 (예: 로그인, 회원가입)
     │   │   └── index.tsx     # 메인 페이지
