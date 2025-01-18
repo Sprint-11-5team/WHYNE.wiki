@@ -19,25 +19,30 @@
     
     ```jsx
     project-root/
-    ├── public/               # 정적 파일 (이미지, 폰트, etc.)
-    ├── src/                  # 소스 코드
-    │   ├── components/       # 재사용 가능한 컴포넌트(css 관련 파일도 이 폴더에)
-    │   │   ├── layout/       # Header, footer, etc.
-    │   │   ├── common/       # Button, DropDown, etc.
-    │   ├── app/              # Next.js app 라우트
-    │   │   ├── api/          # API 라우트
-    │   │   ├── auth/         # 인증 관련 페이지 (예: 로그인, 회원가입)
-    │   │   └── index.tsx     # 메인 페이지
-    │   │   └── _app.tsx      # 모든 페이지의 공통 설정
-    │   ├── styles/           # 전역 스타일 또는 컴포넌트 스타일
-    │   ├── hooks/            # 커스텀 훅
-    │   ├── contexts/         # Context API 관련 파일
-    │   ├── lib/              # 유틸리티 함수, API 호출 함수
-    │   ├── types/            # TypeScript 타입 정의
-    │   └── store/            # 전역 상태 관리 (Recoil, Redux 등 사용 시)
-    ├── .env.local            # 환경 변수
-    ├── next.config.js        # Next.js 설정 파일
-    └── tsconfig.json         # TypeScript 설정 파일
+├── public/               # 정적 파일 (이미지, 폰트 등)
+├── src/                  # 소스 코드
+│   ├── app/              # Next.js app 라우트
+│   │   ├── api/          # API 라우트
+│   │   │   ├── auth/     # /api/auth/
+│   │   │   │   └── route.ts
+│   │   │   ├── users/    # /api/users/
+│   │   │   │   └── route.ts
+│   │   ├── auth/         # 인증 관련 페이지 (로그인, 회원가입)
+│   │   ├── layout.tsx    # 모든 페이지의 공통 레이아웃
+│   │   ├── page.tsx      # 메인 페이지
+│   │   ├── dashboard/    # 대시보드 페이지 (/dashboard/)
+│   │   │   └── page.tsx
+│   ├── components/       # 재사용 가능한 컴포넌트(css 파일 포함)
+│   ├── hooks/            # 커스텀 훅
+│   ├── contexts/         # Context API 관련
+│   ├── lib/              # 유틸리티 함수, API 호출 로직
+│   ├── styles/           # 전역 스타일 또는 컴포넌트 스타일
+│   ├── types/            # TypeScript 타입 정의
+│   └── store/            # 전역 상태 관리 (Recoil, Redux 등)
+├── .env.local            # 환경 변수
+├── next.config.js        # Next.js 설정 파일
+└── tsconfig.json         # TypeScript 설정 파일
+
     ```
     
     https://www.codeit.kr/topics/fe-sprint10-mission/lessons/8612
