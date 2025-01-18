@@ -17,8 +17,8 @@
     - [[(git hook을 활용한) Husky로 commit, push 전 Prettier, ESLint 검사](https://velog.io/@jiynn_12/%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A1%9C-%ED%98%91%EC%97%85%ED%95%98%EA%B8%B0-husky)](https://velog.io/@jiynn_12/%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A1%9C-%ED%98%91%EC%97%85%ED%95%98%EA%B8%B0-husky)
 5. **폴더 및 파일 구조**
     
-    ```jsx
-    project-root/
+```jsx
+project-root/
 ├── public/               # 정적 파일 (이미지, 폰트 등)
 ├── src/                  # 소스 코드
 │   ├── app/              # Next.js app 라우트
@@ -42,7 +42,6 @@
 ├── .env.local            # 환경 변수
 ├── next.config.js        # Next.js 설정 파일
 └── tsconfig.json         # TypeScript 설정 파일
-
-    ```
+```
     
     https://www.codeit.kr/topics/fe-sprint10-mission/lessons/8612
