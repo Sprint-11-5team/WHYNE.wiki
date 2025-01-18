@@ -43,5 +43,3 @@ project-root/
 ├── next.config.js        # Next.js 설정 파일
 └── tsconfig.json         # TypeScript 설정 파일
 ```
-    
-    https://www.codeit.kr/topics/fe-sprint10-mission/lessons/8612
