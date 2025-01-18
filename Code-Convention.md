@@ -30,8 +30,6 @@ project-root/
 │   │   ├── auth/         # 인증 관련 페이지 (로그인, 회원가입)
 │   │   ├── layout.tsx    # 모든 페이지의 공통 레이아웃
 │   │   ├── page.tsx      # 메인 페이지
-│   │   ├── dashboard/    # 대시보드 페이지 (/dashboard/)
-│   │   │   └── page.tsx
 │   ├── components/       # 재사용 가능한 컴포넌트(css 파일 포함)
 │   ├── hooks/            # 커스텀 훅
 │   ├── contexts/         # Context API 관련
